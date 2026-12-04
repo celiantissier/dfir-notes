@@ -104,10 +104,13 @@ Le svchost 448 est un svchost légitime (parent `services.exe`) qui lance aussi 
 |---|---|---|
 | Execution | T1204.002, Malicious File | oneetx.exe exécuté depuis le dossier Temp |
 | Persistence | T1053.005, Scheduled Task | Relance par le svchost du Planificateur de tâches |
-| Defense Evasion | T1027.002, Software Packing | Zone RWX avec en-tête MZ |
-| Defense Evasion | T1218.011, Rundll32 | rundll32.exe lancé par oneetx.exe |
+| Stealth | T1027.002, Software Packing | Zone RWX avec en-tête MZ dans oneetx.exe, hypothèse retenue |
+| Stealth | T1055, Process Injection | Hypothèse alternative, confiance faible. L'injection vise normalement un autre processus, or la zone est dans oneetx.exe lui même |
+| Stealth | T1218.011, Rundll32 | rundll32.exe lancé par oneetx.exe |
 | Command and Control | T1071.001, Web Protocols | HTTP vers 77.91.124.20:80 |
 | Command and Control | T1090 et T1573, Proxy et canal chiffré | Trafic du malware dans le tunnel Outline |
+
+Les tactiques suivent la version actuelle d'ATT&CK, où Defense Evasion a été scindée en Stealth et Defense Impairment. L'analyse a ensuite été modélisée dans OpenCTI, voir le [dépôt cti-lab](https://github.com/celiantissier/cti-lab#redline-modélisé-dans-opencti).
 
 ## Indicateurs
 
