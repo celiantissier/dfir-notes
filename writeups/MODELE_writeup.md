@@ -3,7 +3,6 @@
 **Plateforme** CyberDefenders, lab retiré, <lien>
 **Domaine** (analyse mémoire, analyse disque, réseau, logs)
 **Outils**
-**Date**
 
 ## Scénario
 

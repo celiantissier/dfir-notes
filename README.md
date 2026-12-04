@@ -7,6 +7,7 @@ Notes d'investigation numérique et de réponse à incident. Analyse mémoire, a
 | Dossier | Contenu |
 |---|---|
 | `cheatsheets/` | Aide-mémoire construits au fil des analyses (Volatility 3, artefacts Windows) |
+| `lab/` | Scripts du poste d'analyse isolé (installation des outils, ouverture d'un cas avec traçabilité, triage mémoire) |
 | `writeups/` | Comptes rendus d'investigation sur des labs CyberDefenders **retirés** |
 
 ## Règles de publication
@@ -16,9 +17,9 @@ Notes d'investigation numérique et de réponse à incident. Analyse mémoire, a
 
 ## Write-ups
 
-| Lab | Domaine | Outils | Date |
-|---|---|---|---|
-| à venir | | | |
+| Lab | Domaine | Outils |
+|---|---|---|
+| [RedLine](writeups/cyberdefenders_redline.md) | Analyse mémoire Windows, infection Amadey | Volatility 3, strings, VirusTotal |
 
 ## Environnement
 
